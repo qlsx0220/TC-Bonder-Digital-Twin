@@ -107,9 +107,8 @@ All numerical results are simulation-based and should not be interpreted as expe
 
 - CAD/: 3D assembly and design files
 - Simulation/: Python simulation source code
-- Results/: Simulation graphs and output data
 - Documentation/: Technical reports and design records
-- Demo/: Demonstration video, script, and subtitles
+- video/: Demonstration video, script, and subtitles
 
 ## 9. Limitations
 
