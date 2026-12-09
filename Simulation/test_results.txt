@@ -1,0 +1,12 @@
+test_coolant_flow_fault_trips_during_bond (test_integrated_process.IntegratedModelTests.test_coolant_flow_fault_trips_during_bond) ... ok
+test_door_open_trips (test_integrated_process.IntegratedModelTests.test_door_open_trips) ... ok
+test_emergency_stop_trips (test_integrated_process.IntegratedModelTests.test_emergency_stop_trips) ... ok
+test_normal_cycle_completes (test_integrated_process.IntegratedModelTests.test_normal_cycle_completes) ... ok
+test_overload_injection_during_bond_trips (test_integrated_process.IntegratedModelTests.test_overload_injection_during_bond_trips) ... ok
+test_pump_off_causes_cooling_block_overtemperature_trip (test_integrated_process.IntegratedModelTests.test_pump_off_causes_cooling_block_overtemperature_trip) ... ok
+test_vacuum_loss_during_alignment_trips (test_integrated_process.IntegratedModelTests.test_vacuum_loss_during_alignment_trips) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.144s
+
+OK
